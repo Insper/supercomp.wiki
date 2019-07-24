@@ -1,6 +1,3 @@
-% Super Computação
-% Igor Montagner, Luciano Soares
-% 2019/2
 
 # Introdução a C++
 
