@@ -113,7 +113,7 @@ Adapte sua função `main` para usar as subclasses de experimento e o método `r
 
 ## Operator overloading
 
-Nossa classe experimento permite a execução dos códigos do experimentos. Como exercício, implemente os 
+Nossa classe experimento permite a execução dos códigos do experimentos, mas em alguns pontos ainda não é muito prático trabalhar com ela. Vamos sobrescrever alguns operadores para que seja possível comparar instâncias de `Experimento` entre si e com números fracionários. 
 
 ### Exercício:
 
