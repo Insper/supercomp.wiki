@@ -13,13 +13,59 @@ em um programa orientado a objetos contendo vários arquivos de código fonte.
 ## Orientação a objetos em *C++*
 
 A criação de classes em *C++* é normalmente divida em um arquivo cabeçalho *.hpp* contendo a definição da classe e um arquivo 
-*.cpp* contendo a implementação dos métodos declarados no arquivo de cabeçalho. Para usarmos nossa classe em outros arquivos basta incluir o cabeçalho usando o comando `#include`. 
+*.cpp* contendo a implementação dos métodos declarados no arquivo de cabeçalho. Para usarmos nossa classe em outros arquivos basta incluir o cabeçalho usando o comando `#include`. Veja os exemplos abaixo. 
 
+```cpp
+// arquivo exemplo.hpp
 
+#ifndef EXEMPLO_H
+#define EXEMPLO_H
 
-% TODO: compilação várias fontes
-% TODO: shell script compila.sh
+class ExemploRect {
+    // variáveis declaradas aqui são privadas por padrão
+    ;
+    public:
+        ExemploRect(int, int);
+        // variáveis declaradas aqui são públicas
+        double w, h;
+        double area();
+};
 
+#endif
+```
+
+```cpp
+// arquivo exemplo.cpp
+
+#include "exemplo.hpp"
+#include <iostream>
+
+// A função abaixo é chamada ao criar um objeto ExemploRect
+ExemploRect::ExemploRect(int w, int h) : w(w), h(h) {
+    std::cout << "Objeto Exemplo Rect criado!\n";
+}
+
+double ExemploRect::area() {
+    return w * h; // atributos podem ser acessados diretamente.
+}
+```
+
+Com isto feito, podemos usar nossa classe da seguinte maneira:
+
+```cpp
+#include "exemplo.hpp"
+
+//dentro do main
+ExemploRect e(10, 20);
+std::cout << e.area() << "\n";
+
+```
+
+A compilação agora deverá levar em conta que nosso programa está espalhado em vários arquivos. A maneira mais simples de fazê-lo é simplesmente incluir todos os arquivos na mesma execução do `g++`:
+
+    > $ g++ main.cpp exemplo.cpp -o main
+
+Isto não é uma boa prática, mas servirá para esta aula. (Re)Veremos boas práticas de compilação na próxima aula. 
 
 ### Exercício:
 
