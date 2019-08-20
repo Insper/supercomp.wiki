@@ -74,7 +74,7 @@ Para isto será necessário olhar as seguintes documentações:
 Faça as seguintes modificações no seu exercício final:
 
 1. troque todas alocações para usar smart pointers
-1. utilize `std::array` para guardar os dados gerados em `gera_entrada`. 
+1. utilize `std::vector` para guardar os dados gerados em `gera_entrada`. 
 1. faça com que a função `gera_entrada` gere os dados segundo uma normal com média 5 e variância 0.5
 1. modifique `Experimento::run` para rodar a função `Experimento::experiment_code` 10 vezes. Esta função deverá retornar um `std::pair` com a média e o desvio padrão dos tempos de execução.
 1. crie um `std::vector` para guardar os resultados dos experimentos (devolvidos pela função acima). 
