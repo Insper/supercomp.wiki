@@ -1,5 +1,5 @@
 
-# Parte 0 - `thrust` $\leftrightarrow$ CUDA C
+# Parte 0 - `thrust` -> CUDA C
 
 Nas últimas aulas alocamos memória na GPU e transferimos dados usando `thrust::device_vector`. Assim como a transformação customizada do último exercício, kernels em CUDA C recebem ponteiros diretamente para os dados. Podemos obter estes ponteiros com as seguintes chamadas.
 
